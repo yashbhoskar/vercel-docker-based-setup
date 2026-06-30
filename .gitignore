@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local Vercel state
+.vercel/
